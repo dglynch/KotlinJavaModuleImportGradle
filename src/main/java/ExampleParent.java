@@ -1,4 +1,4 @@
-import java.util.Set;
+import module java.base;
 
 public class ExampleParent {
     public Set<String> examples() {
